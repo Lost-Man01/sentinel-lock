@@ -1,0 +1,28 @@
+{
+  "timerSeconds": 171235,
+  "frozen": false,
+  "metaMood": 0,
+  "dailyFreezeAvailable": true,
+  "lastFreezeDay": "2026-02-03",
+  "social": {
+    "weeklyActiveDays": [
+      "Fri",
+      "Thu",
+      "Mon",
+      "Sat"
+    ],
+    "todayActive": false,
+    "dailyBudgetMinutes": 120,
+    "dailyUsedMinutes": 0,
+    "slotOpen": false,
+    "slotStart": null,
+    "slotAccumulator": {
+      "add": 0,
+      "reduce": 0,
+      "freezeRequested": false,
+      "bots": []
+    },
+    "weeklyKey": 6
+  },
+  "lastTick": 1770083782303
+}

@@ -1,0 +1,13 @@
+{
+  "lock": {
+    "active": false,
+    "startTime": null,
+    "endTime": null,
+    "frozen": false,
+    "pillory": false
+  },
+  "display": {
+    "showTimer": false,
+    "message": "No lock active."
+  }
+}
